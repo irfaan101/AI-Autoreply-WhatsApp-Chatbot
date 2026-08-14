@@ -1,0 +1,8 @@
+profile.json 
+education.json    
+professional.json
+.env
+venv/
+whatsapp_session/
+__pycache__/
+*.pyc

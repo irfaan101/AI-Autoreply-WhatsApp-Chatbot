@@ -1,0 +1,191 @@
+{
+  "education": {
+    "degree": "B.Tech Computer Science and Engineering",
+    "college": "Example Institute of Technology",
+    "period": "2022-2026",
+    "completed": "August 2026",
+    "cgpa": "7.50",
+    "percentage": "75.00%",
+    "division": "First Division",
+    "10th": {
+      "year": 2020,
+      "school": "Example High School",
+      "total": "225/300",
+      "percentage": "75.00%",
+      "subjects": {
+        "English": "PASS",
+        "Hindi": "PASS",
+        "Sanskrit": "78/100",
+        "Mathematics": "80/100",
+        "Science": "72/100",
+        "Social Science": "65/100"
+      }
+    },
+    "12th": {
+      "year": 2022,
+      "school": "Example Higher Secondary School",
+      "stream": "Science",
+      "total": "375/500",
+      "percentage": "75.00%",
+      "subjects": {
+        "English": "75/100",
+        "Hindi": "80/100",
+        "Mathematics": "78/100",
+        "Physics": "70/100",
+        "Chemistry": "72/100"
+      }
+    },
+    "semester_sgpa": {
+      "1": "7.00",
+      "2": "7.20",
+      "3": "7.10",
+      "4": "7.40",
+      "5": "7.80",
+      "6": "8.00",
+      "7": "8.10",
+      "8": "8.20"
+    },
+    "semester_subjects": {
+      "1": {
+        "BT101": "Engineering Chemistry",
+        "BT102": "Mathematics-I",
+        "BT103": "English for Communication",
+        "BT104": "Basic Electrical & Electronics Engineering",
+        "BT105": "Engineering Graphics",
+        "BT106": "Manufacturing Practices",
+        "BT108": "Swachh Bharat Unnat Bharat Abhiyan/Rural Outreach"
+      },
+      "2": {
+        "BT201": "Engineering Physics",
+        "BT202": "Mathematics-II",
+        "BT203": "Basic Mechanical Engineering",
+        "BT204": "Basic Civil Engineering & Mechanics",
+        "BT205": "Basic Computer Engineering",
+        "BT206": "Language Lab & Seminars"
+      },
+      "3": {
+        "CS302": "Discrete Structure",
+        "CS303": "Data Structure",
+        "CS304": "Digital Systems",
+        "CS305": "Object Oriented Programming & Methodology",
+        "ES301": "Energy & Environmental Engineering",
+        "BT107": "Evaluation of Internship-I",
+        "CS306": "Computer Workshop"
+      },
+      "4": {
+        "BT401": "Mathematics-III",
+        "CS402": "Analysis Design of Algorithm",
+        "CS403": "Software Engineering",
+        "CS404": "Computer Organization & Architecture",
+        "CS405": "Operating Systems",
+        "CS406": "Programming Practices"
+      },
+      "5": {
+        "CS501": "Theory of Computation",
+        "CS502": "Database Management Systems",
+        "CS503": "Departmental Elective (Cyber Security)",
+        "CS504": "Open Elective (Internet and Web Technology)",
+        "BT407": "Evaluation of Internship-II",
+        "CS505": "Lab (Linux)",
+        "CS506": "Lab (Python)",
+        "CS508": "Minor Project-I"
+      },
+      "6": {
+        "CS601": "Machine Learning",
+        "CS602": "Computer Networks",
+        "CS603": "Departmental Elective (Compiler Design)",
+        "CS604": "Open Elective (Project Management)",
+        "CS605": "Data Analytics Lab",
+        "CS606": "Skill Development Lab",
+        "CS608": "Minor Project-II"
+      },
+      "7": {
+        "CS701": "Software Architectures",
+        "CS702": "Departmental Elective (Deep & Reinforcement Learning)",
+        "CS703": "Open Elective (Data Mining and Warehousing)",
+        "CS607": "Evaluation of Internship-III",
+        "CS704": "Departmental Elective Lab",
+        "CS705": "Open Elective Lab",
+        "CS706": "Major Project-I"
+      },
+      "8": {
+        "CS801": "Internet of Things",
+        "CS802": "Departmental Elective (Cloud Computing)",
+        "CS803": "Open Elective (Managing Innovation and Entrepreneurship)",
+        "CS804": "D/O Elective Lab",
+        "CS805": "Major Project-II"
+      }
+    },
+    "semester_grades": {
+      "1": {
+        "BT101": "B",
+        "BT102": "B",
+        "BT103": "B+",
+        "BT104": "B",
+        "BT105": "B",
+        "BT106": "A",
+        "BT108": "A"
+      },
+      "2": {
+        "BT201": "B+",
+        "BT202": "B",
+        "BT203": "B",
+        "BT204": "B",
+        "BT205": "B+",
+        "BT206": "A"
+      },
+      "3": {
+        "CS302": "B",
+        "CS303": "B+",
+        "CS304": "B",
+        "CS305": "B+",
+        "ES301": "B+",
+        "BT107": "B",
+        "CS306": "A"
+      },
+      "4": {
+        "BT401": "B+",
+        "CS402": "B",
+        "CS403": "B+",
+        "CS404": "B",
+        "CS405": "B+",
+        "CS406": "A"
+      },
+      "5": {
+        "CS501": "B+",
+        "CS502": "B+",
+        "CS503": "B",
+        "CS504": "B+",
+        "BT407": "A",
+        "CS505": "A",
+        "CS506": "A",
+        "CS508": "B+"
+      },
+      "6": {
+        "CS601": "B+",
+        "CS602": "B+",
+        "CS603": "B",
+        "CS604": "B+",
+        "CS605": "A",
+        "CS606": "B+",
+        "CS608": "A"
+      },
+      "7": {
+        "CS701": "B+",
+        "CS702": "B",
+        "CS703": "B+",
+        "CS607": "A",
+        "CS704": "A+",
+        "CS705": "A+",
+        "CS706": "A"
+      },
+      "8": {
+        "CS801": "B+",
+        "CS802": "B+",
+        "CS803": "B",
+        "CS804": "A",
+        "CS805": "A"
+      }
+    }
+  }
+}

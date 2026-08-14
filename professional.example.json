@@ -1,0 +1,112 @@
+{
+  "skills": {
+    "programming": [
+      "Python",
+      "JavaScript"
+    ],
+    "backend": [
+      "Node.js",
+      "Express",
+      "Python Backend"
+    ],
+    "frontend": [
+      "React",
+      "TypeScript"
+    ],
+    "databases": [
+      "MySQL",
+      "MongoDB",
+      "Firebase"
+    ],
+    "ai_ml": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Generative AI",
+      "Google Gemini",
+      "AI Automation"
+    ],
+    "tools": [
+      "Git",
+      "Docker",
+      "Linux CLI",
+      "Google Colab",
+      "Microsoft Excel",
+      "Power BI"
+    ],
+    "other": [
+      "Google OAuth 2.0",
+      "REST APIs",
+      "Semantic Retrieval",
+      "Binary Classification",
+      "Pathway Framework"
+    ]
+  },
+  "projects": {
+    "AI Agriculture Platform": {
+      "role": "Co-Founder",
+      "description": "AI-driven agriculture platform for crop disease diagnosis, market analytics and localized weather information.",
+      "technologies": [
+        "Google Gemini",
+        "React",
+        "Flask",
+        "Python",
+        "Firebase",
+        "Government Data API",
+        "Weather API"
+      ],
+      "live": "https://your-project.vercel.app/",
+      "research_paper": "AI-Driven Agriculture Research Paper",
+      "doi": "10.5281/zenodo/XXXXXXXX"
+    },
+    "AI Email Assistant": {
+      "technologies": [
+        "Python",
+        "Generative AI",
+        "Google OAuth 2.0",
+        "REST APIs"
+      ],
+      "program": "AI Agents Intensive Program"
+    },
+    "Data Analytics Hackathon": {
+      "achievement": "National Level Selection",
+      "technologies": [
+        "Python",
+        "Excel",
+        "Power BI",
+        "Google Colab"
+      ]
+    },
+    "Data Science Hackathon": {
+      "achievement": "Cleared Round 1",
+      "technologies": [
+        "Python",
+        "Semantic Retrieval",
+        "Binary Classification"
+      ]
+    },
+    "AI Governance Platform": {
+      "type": "24HR Hackathon Project",
+      "technologies": [
+        "React",
+        "Generative AI",
+        "Tailwind CSS"
+      ]
+    }
+  },
+  "experience": {
+    "Web Development Internship": {
+      "role": "Web Development Intern",
+      "mode": "Online",
+      "location": "Your City, Your State"
+    }
+  },
+  "achievements": [
+    "AI Agents Intensive Program",
+    "AI & Data Analysis Expert Session",
+    "National Level Hackathon",
+    "Entrepreneurship Awareness Program",
+    "Python Certification",
+    "IT Primer Certification",
+    "National Level Hackathon Participation"
+  ]
+}
